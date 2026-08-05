@@ -28,7 +28,7 @@
 
 .about h2 {
   font-size: 1.3rem;
-  color: #642db8;
+  color: #e79bca;
   margin-bottom: 12px;
 }
 

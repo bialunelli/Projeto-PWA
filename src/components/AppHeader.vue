@@ -1,6 +1,6 @@
 <template>
   <header class="app-header">
-    <h1>Meus gestor de Tarefas!!!!</h1>
+    <h1>Meus gestor de Tarefas</h1>
     <nav>
       <router-link to="/">Início</router-link>
       <router-link to="/about">Sobre</router-link>
@@ -34,13 +34,13 @@ function handleLogout() {
   justify-content: space-between;
   align-items: center;
   padding: 16px 0;
-  border-bottom: 3px solid #642db8;
+  border-bottom: 3px solid #e79bca;
   margin-bottom: 24px;
 }
 
 .app-header h1 {
   font-size: 1.4rem;
-  color: #642db8;
+  color: #e79bca;
 }
 
 nav {
@@ -50,17 +50,17 @@ nav {
 
 nav a {
   text-decoration: none;
-  color: #666;
+  color: #e79bca;
   font-weight: 500;
   font-size: 0.9rem;
 }
 
 nav a.router-link-active {
-  color: #642db8;
+  color: #e79bca;
 }
 nav button {
   text-decoration: none;
-  color: #666;
+  color: #e79bca;
   font-weight: 500;
   font-size: 0.9rem;
   background: none;

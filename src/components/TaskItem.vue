@@ -1,17 +1,3 @@
-Aqui está o seu arquivo `TaskItem.vue` totalmente repaginado e corrigido.
-
-### 🛠️ O que mudou?
-
-* **Correção da Imagem Gigante:** A imagem dentro do dialog agora tem um controle inteligente de tamanho máximo (`max-width: 400px` e `max-height: 70vh`), impedindo que ela quebre o layout e garantindo que ela mantenha a proporção original (`object-fit: contain`).
-* **Visual do Dialog Modernizado:** Transformei o dialog em um modal elegante centralizado na tela, adicionando um efeito de fundo semi-transparente fosco (`backdrop-filter`) para dar destaque à imagem.
-* **Botão "Fechar" Estilizado:** Deixou de ser um botão simples de sistema e ganhou um visual limpo, com cantos arredondados, transição suave de cor e posicionamento correto.
-* **Responsividade (Mobile First):** Adicionei regras de `@media` para telas menores que 480px. No celular, o dialog se ajusta para ocupar quase toda a largura da tela (`width: 90%`), e a imagem diminui proporcionalmente sem transbordar, mantendo a interface impecável.
-
----
-
-### `TaskItem.vue` Refatorado
-
-```html
 <template>
   <div class="task-item" :class="{ done: task.done }">
     <button v-if="task.img_url" class="img-indicator" @click="showImage = true" title="Ver imagem">
@@ -57,7 +43,6 @@ defineEmits(['toggle', 'remove', 'edit'])
 </script>
 
 <style scoped>
-/* Estrutura do item da lista */
 .task-item {
   display: flex;
   justify-content: space-between;
@@ -79,7 +64,6 @@ defineEmits(['toggle', 'remove', 'edit'])
   opacity: 0.55;
 }
 
-/* Área reativa do checkbox e texto */
 .task-label {
   display: flex;
   align-items: center;
@@ -92,7 +76,7 @@ defineEmits(['toggle', 'remove', 'edit'])
 .task-label input[type='checkbox'] {
   width: 20px;
   height: 20px;
-  accent-color: #642db8;
+  accent-color: #e79bca;
   cursor: pointer;
   flex-shrink: 0;
 }
@@ -110,7 +94,6 @@ defineEmits(['toggle', 'remove', 'edit'])
   color: #888;
 }
 
-/* Botões de Ação laterais */
 .task-actions {
   display: flex;
   gap: 4px;
@@ -130,7 +113,7 @@ defineEmits(['toggle', 'remove', 'edit'])
 }
 
 .task-edit {
-  color: #4a90d9;
+  color: #e79bca;
 }
 .task-edit:hover {
   background-color: #eaf2fb;
@@ -143,7 +126,6 @@ defineEmits(['toggle', 'remove', 'edit'])
   background-color: #fdecea;
 }
 
-/* Indicador com ícone de Câmera */
 .img-indicator {
   background: none;
   border: none;
@@ -159,11 +141,10 @@ defineEmits(['toggle', 'remove', 'edit'])
 }
 
 .img-indicator:hover {
-  color: #642db8;
+  color: #e79bca;
   background-color: #f1edfa;
 }
 
-/* --- MODAL / DIALOG CUSTOMIZADO --- */
 .image-dialog {
   position: fixed;
   top: 0;
@@ -194,7 +175,6 @@ defineEmits(['toggle', 'remove', 'edit'])
   animation: scaleUp 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
-/* Configuração de tamanho controlado da imagem */
 .dialog-img {
   width: 100%;
   max-width: 400px;
@@ -204,7 +184,6 @@ defineEmits(['toggle', 'remove', 'edit'])
   border: 1px solid #eee;
 }
 
-/* Botão Fechar Estilizado */
 .btn-close-dialog {
   width: 100%;
   padding: 10px;
@@ -223,7 +202,6 @@ defineEmits(['toggle', 'remove', 'edit'])
   color: #212529;
 }
 
-/* Animação suave de entrada */
 @keyframes scaleUp {
   from {
     transform: scale(0.92);
@@ -235,7 +213,6 @@ defineEmits(['toggle', 'remove', 'edit'])
   }
 }
 
-/* --- MEDIA QUERY: MOBILE --- */
 @media (max-width: 480px) {
   .task-item {
     padding: 10px 12px;

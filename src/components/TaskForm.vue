@@ -205,13 +205,13 @@ function handleCancel() {
 }
 
 .task-input:focus {
-  border-color: #642db8;
+  border-color: #e79bca;
   box-shadow: 0 0 0 3px rgba(100, 45, 184, 0.15);
 }
 
 .task-button {
   padding: 12px 20px;
-  background-color: #642db8;
+  background-color: #e79bca;
   color: white;
   border: none;
   border-radius: 8px;
@@ -222,7 +222,7 @@ function handleCancel() {
 }
 
 .task-button:hover:not(:disabled) {
-  background-color: #4e2294;
+  background-color: #e79bca;
 }
 
 .task-button:active:not(:disabled) {
@@ -277,8 +277,8 @@ function handleCancel() {
   gap: 6px;
   padding: 10px 16px;
   background: white;
-  border: 1.5px solid #4a90d9;
-  color: #4a90d9;
+  border: 1.5px solid #e79bca;
+  color: #e79bca;
   border-radius: 6px;
   font-size: 0.875rem;
   font-weight: 500;
@@ -288,8 +288,8 @@ function handleCancel() {
 
 .image-label:hover:not(.disabled) {
   background: #eaf2fb;
-  border-color: #2a72c2;
-  color: #2a72c2;
+  border-color: #e79bca;
+  color: #e79bca;
 }
 
 .image-label.disabled {
@@ -333,7 +333,6 @@ function handleCancel() {
   flex-basis: 100%;
 }
 
-/* 📱 --- REGRAS DE MEIOS / MEDIA QUERIES PARA MOBILE --- */
 @media (max-width: 580px) {
   .task-row {
     flex-direction: column; /* Input em cima, botões embaixo */

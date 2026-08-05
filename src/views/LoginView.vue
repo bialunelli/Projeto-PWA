@@ -80,14 +80,13 @@ async function handleLogin() {
   padding: 2.5rem;
   border-radius: 24px;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
-
   display: flex;
   flex-direction: column;
   gap: 1.5rem;
 }
 
 h1 {
-  color: #642db8;
+  color: #e79bca;
   font-size: 2rem;
   font-weight: 700;
   text-align: center;
@@ -119,7 +118,7 @@ h1 {
 
 .field input:focus {
   outline: none;
-  border-color: #642db8;
+  border-color: #e79bca;
   box-shadow: 0 0 0 4px rgba(100, 45, 184, 0.12);
 }
 
@@ -127,7 +126,7 @@ button {
   height: 54px;
   border: none;
   border-radius: 12px;
-  background: #642db8;
+  background: #e79bca;
   color: white;
   font-size: 1rem;
   font-weight: 600;
@@ -136,7 +135,7 @@ button {
 }
 
 button:hover:not(:disabled) {
-  background: #5725a3;
+  background: #e79bca;
   transform: translateY(-1px);
 }
 
