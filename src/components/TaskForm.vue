@@ -1,3 +1,7 @@
+import { classifyAccuracy } from '../utils/location.js'
+
+const accuracyLevel = computed(() => classifyAccuracy(location.value?.accuracy))
+
 <template>
   <form class="task-form" @submit.prevent="handleSubmit">
     <div class="task-row">
@@ -33,6 +37,9 @@
                 ? '📷 Fotografar'
                 : '📁 Adicionar imagem'
           }}
+        </span>
+
+        <span v-if="accuracyLevel" :class="`accuracy-badge accuracy-badge--${accuracyLevel}`"> Precisão {{ accuracyLevel }}
         </span>
 
         <input
@@ -208,6 +215,15 @@ function handleCancel() {
   border-color: #e79bca;
   box-shadow: 0 0 0 3px rgba(100, 45, 184, 0.15);
 }
+
+.accuracy-badge {
+  font-size: 0.75rem;
+  padding: 2px 8px;
+  border-radius: 12px;
+}
+.accuracy-badge--boa { background: #d4edda; color: #155724; }
+.accuracy-badge--moderada { background: #fff3cd; color: #856404; }
+.accuracy-badge--baixa { background: #f8d7da; color: #721c24; }
 
 .task-button {
   padding: 12px 20px;

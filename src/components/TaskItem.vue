@@ -1,4 +1,5 @@
 <template>
+
   <div class="task-item" :class="{ done: task.done }">
     <button v-if="task.img_url" class="img-indicator" @click="showImage = true" title="Ver imagem">
       <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
@@ -18,6 +19,10 @@
       <button class="task-remove" @click="$emit('remove', task.id)">Remover</button>
     </div>
   </div>
+
+  <span v-if="task.location_label" class="task-location-tag" :title="task.location_label">
+  📍 {{ task.location_label }}
+  </span>
 
   <dialog v-if="showImage" open class="image-dialog" @click.self="showImage = false">
     <div class="dialog-content">
@@ -40,6 +45,7 @@ defineProps({
 })
 
 defineEmits(['toggle', 'remove', 'edit'])
+
 </script>
 
 <style scoped>
